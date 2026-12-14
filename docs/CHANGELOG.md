@@ -6,6 +6,15 @@ Nos apegamos a [SEMVER](SEMVER.md), revisa la información para entender mejor e
 
 Estos cambios se aplican y se publican, pero aún no son parte de una versión liberada.
 
+### 2026-12-14
+
+El proceso de integración continua falló porque *Composer* ya no instala `robrichards/xmlseclibs` versión 3.1,
+que tiene alertas de seguridad, por lo que se aplicaron los siguientes cambios:
+
+- Se permite usar `robrichards/xmlseclibs` en sus versiones 4.0 y 5.0, además de la versión 3.1.
+  La versión 5.0 requiere PHP 8.3 o superior; con PHP 8.1 y PHP 8.2 se instala la versión 4.0.
+- La firma de `Helpers\DocumentSigner` no cambia: la prueba compara contra el mismo documento firmado.
+
 ## Versión 0.6.1 2026-02-04
 
 - Se comprueba la compatibilidad con PHP 8.5.
